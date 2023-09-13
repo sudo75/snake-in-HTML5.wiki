@@ -1,0 +1,1 @@
+Welcome to the snake-in-HTML5 wiki!
